@@ -1,1 +1,1 @@
-# eliz-dogus2000-frontend
+# eliz-kocogluinsaat-frontend
